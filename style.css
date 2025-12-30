@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  position: fixed;
+  top: 15px;
+  width: 100%;
+  text-align: center;
+  color: #d400ff;
+  letter-spacing: 4px;
+  font-size: 32px;
+  text-shadow: 0 0 20px #d400ff;
+  z-index: 10;
+}
+
+canvas {
+  display: block;
+}
